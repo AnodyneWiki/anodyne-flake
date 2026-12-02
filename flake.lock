@@ -48,11 +48,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1795956266,
-        "narHash": "sha256-N34SiNl7lDmJHGlQ53TmqxXRG+Kcm8sYxo2C7h78mn8=",
+        "lastModified": 1796204218,
+        "narHash": "sha256-kVETH8nh9poJ0accePnecKUKHl1J4coeobLYq3qb54M=",
         "owner": "AnodyneWiki",
         "repo": "anodyne-frontend",
-        "rev": "7ac3cf6b6f59320f792fbf85143cf69ba6c22af6",
+        "rev": "1d906f904890365171940fd7e75febc49b01f4d3",
         "type": "github"
       },
       "original": {
@@ -306,11 +306,11 @@
     },
     "nixpkgs_6": {
       "locked": {
-        "lastModified": 1795761588,
-        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {
